@@ -1,0 +1,88 @@
+/* Colors and fonts */
+body {
+  background-color: #FFF5F5;
+  color:white;
+  font-family: 'playfair display', serif;
+  font-size:20px;
+}
+
+h1 {
+	color: hotpink;
+	font-family: 'aileron', sans-serif;
+	font-size: 50px;
+} 
+
+h2{
+	font-family: 'aileron', sans-serif;
+} 
+
+/* Links */
+a {
+	text-decoration : none;
+	color: white;
+}
+a:hover {
+	color:white;
+}
+
+
+/* Custom design with class*/
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+
+.card-pink {
+	background-color: #FFCDC9;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+
+.img-circle {
+ 	border-radius: 50%;
+ 	width: 150px;
+ 	height: 150px;
+ 	object-fit: cover;
+ }
+
+.btn-hotpink {
+	background-color: white;
+	color: pink;
+	padding: 15px 20px;
+	border-radius: 4px;
+}
+
+.btn-hotpink:hover {
+	background-color: hotpink;
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i {
+	font-size: 50px;
+	color: white;
+}
+.list-inline i:hover {
+    color: hotpink;
+}
+
+/* Design adjustements using id */
+#introduction p {
+	margin-bottom: 40px;
+}
+
+
+
+
+
